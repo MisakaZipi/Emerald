@@ -1,0 +1,28 @@
+{
+  "input_map": {
+    "move_up": {
+      "godot_action": "ui_up",
+      "keys": ["W", "Up"]
+    },
+    "move_down": {
+      "godot_action": "ui_down",
+      "keys": ["S", "Down"]
+    },
+    "move_left": {
+      "godot_action": "ui_left",
+      "keys": ["A", "Left"]
+    },
+    "move_right": {
+      "godot_action": "ui_right",
+      "keys": ["D", "Right"]
+    },
+    "interact_confirm": {
+      "godot_action": "ui_accept",
+      "keys": ["Enter", "Space"]
+    },
+    "menu_cancel": {
+      "godot_action": "ui_cancel",
+      "keys": ["Esc", "Backspace"]
+    }
+  }
+}

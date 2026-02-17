@@ -1,0 +1,9 @@
+[
+  {
+    "id": "npc_mom",
+    "name": "妈妈",
+    "sprite": "assets/characters/npc_mom.png",
+    "facing": "down",
+    "dialogue": "dialogue_mom_intro"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "m001_sprouty",
+    "name": "苗苗",
+    "name_en": "Sprouty",
+    "types": [
+      "grass"
+    ],
+    "base_stats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spd": 45,
+      "spa": 65,
+      "spd2": 65
+    },
+    "growth": "medium",
+    "moves": [
+      "tackle",
+      "leaf_burst"
+    ],
+    "evolves_to": null,
+    "description": "一只可爱的草系怪物。头顶的叶子会随着心情轻轻摇摆。"
+  }
+]

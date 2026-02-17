@@ -1,0 +1,58 @@
+[
+  {
+    "id": "potion",
+    "name": "伤药",
+    "name_en": "Potion",
+    "type": "consumable",
+    "desc": "恢复一只怪物 20 HP。",
+    "effects": [
+      {
+        "type": "heal_hp",
+        "value": 20
+      }
+    ],
+    "price": 100
+  },
+  {
+    "id": "super_potion",
+    "name": "好伤药",
+    "name_en": "Super Potion",
+    "type": "consumable",
+    "desc": "恢复一只怪物 50 HP。",
+    "effects": [
+      {
+        "type": "heal_hp",
+        "value": 50
+      }
+    ],
+    "price": 300
+  },
+  {
+    "id": "monster_ball",
+    "name": "怪兽球",
+    "name_en": "Monster Ball",
+    "type": "ball",
+    "desc": "用于捕捉野生怪物的道具。",
+    "effects": [
+      {
+        "type": "catch",
+        "rate": 1.0
+      }
+    ],
+    "price": 200
+  },
+  {
+    "id": "berry",
+    "name": "树果",
+    "name_en": "Berry",
+    "type": "consumable",
+    "desc": "携带后，在危急时自动恢复 10 HP。",
+    "effects": [
+      {
+        "type": "heal_hp",
+        "value": 10
+      }
+    ],
+    "price": 50
+  }
+]

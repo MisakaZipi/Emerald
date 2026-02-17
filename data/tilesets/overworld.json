@@ -1,0 +1,119 @@
+{
+  "id": "overworld",
+  "tile_size": 16,
+  "image": "assets/tilesets/overworld.png",
+  "tiles": [
+    {
+      "index": 0,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 1,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 2,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 3,
+      "tags": [
+        "grass",
+        "encounter"
+      ]
+    },
+    {
+      "index": 4,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 5,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 6,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 7,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 8,
+      "tags": [
+        "water",
+        "blocked"
+      ]
+    },
+    {
+      "index": 9,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 10,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 11,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 12,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 13,
+      "tags": [
+        "door",
+        "interactable"
+      ]
+    },
+    {
+      "index": 14,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 15,
+      "tags": [
+        "sign",
+        "interactable"
+      ]
+    }
+  ]
+}

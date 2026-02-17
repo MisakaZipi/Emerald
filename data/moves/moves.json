@@ -1,0 +1,45 @@
+[
+  {
+    "id": "tackle",
+    "name": "撞击",
+    "name_en": "Tackle",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "description": "用身体撞击对手。",
+    "effects": []
+  },
+  {
+    "id": "leaf_burst",
+    "name": "叶爆",
+    "name_en": "Leaf Burst",
+    "type": "grass",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "description": "射出锋利的叶片攻击对手。",
+    "effects": []
+  },
+  {
+    "id": "growl",
+    "name": "吼叫",
+    "name_en": "Growl",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 40,
+    "description": "发出可怕的吼叫，降低对手攻击。",
+    "effects": [
+      {
+        "type": "stat_change",
+        "target": "enemy",
+        "stat": "atk",
+        "change": -1
+      }
+    ]
+  }
+]
