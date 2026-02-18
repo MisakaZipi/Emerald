@@ -5,7 +5,6 @@ func enter(context: Node) -> void:
         context.get_node("World").visible = false
     if context.has_node("Battle"):
         context.get_node("Battle").visible = true
-        BattleSystem.on_battle_entered()
 
 func update(_delta: float, _context: Node) -> void:
     pass

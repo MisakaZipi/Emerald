@@ -1,0 +1,182 @@
+[
+  {
+    "id": "trainer_rival_1",
+    "name": "小绿",
+    "class": "Rival",
+    "sprite": "assets/trainers/trainer_rival.png",
+    "team": [
+      {
+        "monster_id": "m002_embercub",
+        "level": 5,
+        "moves": [
+          "scratch",
+          "ember"
+        ]
+      }
+    ],
+    "reward_money": 300,
+    "intro_dialogue": "dialogue_rival_intro",
+    "win_dialogue": "dialogue_rival_win",
+    "lose_dialogue": "dialogue_rival_lose",
+    "ai_type": "smart"
+  },
+  {
+    "id": "trainer_youngster_joey",
+    "name": "阿强",
+    "class": "Youngster",
+    "sprite": "assets/trainers/trainer_youngster.png",
+    "team": [
+      {
+        "monster_id": "m005_furball",
+        "level": 3
+      },
+      {
+        "monster_id": "m004_bugnome",
+        "level": 3
+      }
+    ],
+    "reward_money": 100,
+    "intro_dialogue": "dialogue_trainer_youngster",
+    "win_dialogue": "dialogue_trainer_youngster_win",
+    "lose_dialogue": "dialogue_trainer_youngster_lose",
+    "ai_type": "basic"
+  },
+  {
+    "id": "trainer_lass_sally",
+    "name": "小美",
+    "class": "Lass",
+    "sprite": "assets/trainers/trainer_lass.png",
+    "team": [
+      {
+        "monster_id": "m001_sprouty",
+        "level": 4
+      },
+      {
+        "monster_id": "m001_sprouty",
+        "level": 4
+      }
+    ],
+    "reward_money": 120,
+    "intro_dialogue": "dialogue_trainer_lass",
+    "win_dialogue": "dialogue_trainer_lass_win",
+    "lose_dialogue": "dialogue_trainer_lass_lose",
+    "ai_type": "basic"
+  },
+  {
+    "id": "trainer_bug_catcher_ben",
+    "name": "小虫",
+    "class": "Bug Catcher",
+    "sprite": "assets/trainers/trainer_bug_catcher.png",
+    "team": [
+      {
+        "monster_id": "m004_bugnome",
+        "level": 5
+      },
+      {
+        "monster_id": "m004_bugnome",
+        "level": 5
+      },
+      {
+        "monster_id": "m004_bugnome",
+        "level": 6
+      }
+    ],
+    "reward_money": 150,
+    "intro_dialogue": "dialogue_trainer_bug",
+    "win_dialogue": "dialogue_trainer_bug_win",
+    "lose_dialogue": "dialogue_trainer_bug_lose",
+    "ai_type": "basic"
+  },
+  {
+    "id": "trainer_hiker_rock",
+    "name": "大山",
+    "class": "Hiker",
+    "sprite": "assets/trainers/trainer_hiker.png",
+    "team": [
+      {
+        "monster_id": "m006_rockling",
+        "level": 7
+      },
+      {
+        "monster_id": "m006_rockling",
+        "level": 8
+      }
+    ],
+    "reward_money": 300,
+    "intro_dialogue": "dialogue_trainer_hiker",
+    "win_dialogue": "dialogue_trainer_hiker_win",
+    "lose_dialogue": "dialogue_trainer_hiker_lose",
+    "ai_type": "defensive"
+  },
+  {
+    "id": "trainer_school_kid",
+    "name": "小明",
+    "class": "School Kid",
+    "sprite": "assets/trainers/trainer_school.png",
+    "team": [
+      {
+        "monster_id": "m003_aqualing",
+        "level": 6
+      }
+    ],
+    "reward_money": 180,
+    "intro_dialogue": "dialogue_trainer_school",
+    "win_dialogue": "dialogue_trainer_school_win",
+    "lose_dialogue": "dialogue_trainer_school_lose",
+    "ai_type": "smart"
+  },
+  {
+    "id": "trainer_camper_ethan",
+    "name": "阿野",
+    "class": "Camper",
+    "sprite": "assets/trainers/trainer_camper.png",
+    "team": [
+      {
+        "monster_id": "m005_furball",
+        "level": 8
+      },
+      {
+        "monster_id": "m002_embercub",
+        "level": 9
+      }
+    ],
+    "reward_money": 280,
+    "intro_dialogue": "dialogue_trainer_camper",
+    "win_dialogue": "dialogue_trainer_camper_win",
+    "lose_dialogue": "dialogue_trainer_camper_lose",
+    "ai_type": "balanced"
+  },
+  {
+    "id": "trainer_leader_brock",
+    "name": "小刚",
+    "class": "Gym Leader",
+    "sprite": "assets/trainers/trainer_leader.png",
+    "team": [
+      {
+        "monster_id": "m006_rockling",
+        "level": 12,
+        "moves": [
+          "tackle",
+          "rock_throw",
+          "harden"
+        ]
+      },
+      {
+        "monster_id": "m006_rockling",
+        "level": 14,
+        "moves": [
+          "tackle",
+          "rock_throw",
+          "withdraw"
+        ]
+      }
+    ],
+    "reward_money": 1400,
+    "badge": "badge_rock",
+    "intro_dialogue": "dialogue_leader_intro",
+    "win_dialogue": "dialogue_leader_win",
+    "lose_dialogue": "dialogue_leader_lose",
+    "ai_type": "gym_leader",
+    "heal_after": true
+  }
+]

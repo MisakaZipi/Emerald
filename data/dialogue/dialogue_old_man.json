@@ -1,0 +1,18 @@
+{
+  "id": "dialogue_old_man",
+  "lines": [
+    {
+      "speaker": "老爷爷",
+      "text": "咳咳...年轻人，你知道吗？",
+      "portrait": "assets/portraits/npc_old_man.png"
+    },
+    {
+      "speaker": "老爷爷",
+      "text": "怪物和训练师之间的羁绊是最珍贵的宝物。"
+    },
+    {
+      "speaker": "老爷爷",
+      "text": "只要用心对待它们，它们就会回应你的感情。"
+    }
+  ]
+}

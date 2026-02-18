@@ -4,9 +4,15 @@
     {
       "monster_id": "m001_sprouty",
       "min_lv": 2,
-      "max_lv": 4,
-      "weight": 60
+      "max_lv": 3,
+      "weight": 40
+    },
+    {
+      "monster_id": "m005_furball",
+      "min_lv": 2,
+      "max_lv": 3,
+      "weight": 30
     }
   ],
-  "note": "绿叶镇为安全区，草丛中遭遇率较低"
+  "rate": 0.05
 }

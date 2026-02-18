@@ -1,0 +1,18 @@
+{
+  "id": "dialogue_villager_hint",
+  "lines": [
+    {
+      "speaker": "村民",
+      "text": "你好啊，年轻的训练师！",
+      "portrait": "assets/portraits/npc_villager_01.png"
+    },
+    {
+      "speaker": "村民",
+      "text": "听说翡翠森林深处有稀有的怪物出没..."
+    },
+    {
+      "speaker": "村民",
+      "text": "不过那里也很危险，建议你多准备一些伤药。"
+    }
+  ]
+}

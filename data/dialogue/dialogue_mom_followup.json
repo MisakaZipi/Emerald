@@ -1,0 +1,18 @@
+{
+  "id": "dialogue_mom_followup",
+  "lines": [
+    {
+      "speaker": "妈妈",
+      "text": "你看起来精神不错！",
+      "portrait": "assets/portraits/npc_mom.png"
+    },
+    {
+      "speaker": "妈妈",
+      "text": "如果累了就回家休息，你的床永远为你准备着。"
+    },
+    {
+      "speaker": "妈妈",
+      "text": "还有，记得多和其他训练师交流！"
+    }
+  ]
+}

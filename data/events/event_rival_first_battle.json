@@ -1,0 +1,59 @@
+{
+  "id": "event_rival_first_battle",
+  "name": "宿敌首次对战",
+  "trigger": {
+    "type": "enter_map",
+    "map": "map_route_01",
+    "pos": [
+      5,
+      12
+    ]
+  },
+  "steps": [
+    {
+      "action": "move_npc",
+      "npc": "npc_rival",
+      "path": [
+        [
+          4,
+          12
+        ],
+        [
+          3,
+          12
+        ]
+      ]
+    },
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_rival_challenge"
+    },
+    {
+      "action": "battle",
+      "trainer_id": "trainer_rival_1"
+    },
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_rival_after_battle"
+    },
+    {
+      "action": "set_flag",
+      "flag": "rival_1_defeated",
+      "value": true
+    },
+    {
+      "action": "move_npc",
+      "npc": "npc_rival",
+      "path": [
+        [
+          0,
+          12
+        ]
+      ]
+    }
+  ],
+  "conditions": {
+    "flag_has_starter": true,
+    "flag_rival_1_defeated": false
+  }
+}

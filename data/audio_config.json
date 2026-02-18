@@ -1,0 +1,116 @@
+{
+  "bgm": [
+    {
+      "id": "town_theme",
+      "file": "assets/audio/bgm/town_theme.ogg",
+      "loop_start": 0.0,
+      "loop_end": 48.0,
+      "description": "城镇背景音乐"
+    },
+    {
+      "id": "route_theme",
+      "file": "assets/audio/bgm/route_theme.ogg",
+      "loop_start": 0.0,
+      "loop_end": 64.0,
+      "description": "道路背景音乐"
+    },
+    {
+      "id": "battle_theme",
+      "file": "assets/audio/bgm/battle_theme.ogg",
+      "loop_start": 0.0,
+      "loop_end": 56.0,
+      "description": "战斗背景音乐"
+    },
+    {
+      "id": "victory_theme",
+      "file": "assets/audio/bgm/victory_theme.ogg",
+      "loop_start": 0.0,
+      "loop_end": 16.0,
+      "description": "胜利背景音乐（不循环）"
+    },
+    {
+      "id": "gym_theme",
+      "file": "assets/audio/bgm/gym_theme.ogg",
+      "loop_start": 0.0,
+      "loop_end": 72.0,
+      "description": "道馆战背景音乐"
+    }
+  ],
+  "sfx": [
+    {
+      "id": "step_grass",
+      "file": "assets/audio/sfx/step_grass.wav",
+      "description": "草地脚步声"
+    },
+    {
+      "id": "step_dirt",
+      "file": "assets/audio/sfx/step_dirt.wav",
+      "description": "土地脚步声"
+    },
+    {
+      "id": "open_door",
+      "file": "assets/audio/sfx/open_door.wav",
+      "description": "开门声"
+    },
+    {
+      "id": "menu_confirm",
+      "file": "assets/audio/sfx/menu_confirm.wav",
+      "description": "菜单确认"
+    },
+    {
+      "id": "menu_cancel",
+      "file": "assets/audio/sfx/menu_cancel.wav",
+      "description": "菜单取消"
+    },
+    {
+      "id": "menu_select",
+      "file": "assets/audio/sfx/menu_select.wav",
+      "description": "菜单选择"
+    },
+    {
+      "id": "capture",
+      "file": "assets/audio/sfx/capture.wav",
+      "description": "捕捉成功"
+    },
+    {
+      "id": "capture_fail",
+      "file": "assets/audio/sfx/capture_fail.wav",
+      "description": "捕捉失败"
+    },
+    {
+      "id": "ball_throw",
+      "file": "assets/audio/sfx/ball_throw.wav",
+      "description": "扔球"
+    },
+    {
+      "id": "ball_shake",
+      "file": "assets/audio/sfx/ball_shake.wav",
+      "description": "球摇晃"
+    },
+    {
+      "id": "level_up",
+      "file": "assets/audio/sfx/level_up.wav",
+      "description": "升级"
+    },
+    {
+      "id": "exp_gain",
+      "file": "assets/audio/sfx/exp_gain.wav",
+      "description": "获得经验"
+    },
+    {
+      "id": "item_get",
+      "file": "assets/audio/sfx/item_get.wav",
+      "description": "获得道具"
+    },
+    {
+      "id": "chest_open",
+      "file": "assets/audio/sfx/chest_open.wav",
+      "description": "打开宝箱"
+    },
+    {
+      "id": "save_game",
+      "file": "assets/audio/sfx/save_game.wav",
+      "description": "保存游戏"
+    }
+  ]
+}

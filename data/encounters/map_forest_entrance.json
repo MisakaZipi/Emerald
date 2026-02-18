@@ -1,0 +1,30 @@
+{
+  "map_id": "map_forest_entrance",
+  "encounters": [
+    {
+      "monster_id": "m001_sprouty",
+      "min_lv": 4,
+      "max_lv": 6,
+      "weight": 35
+    },
+    {
+      "monster_id": "m004_bugnome",
+      "min_lv": 3,
+      "max_lv": 5,
+      "weight": 35
+    },
+    {
+      "monster_id": "m002_embercub",
+      "min_lv": 4,
+      "max_lv": 6,
+      "weight": 15
+    },
+    {
+      "monster_id": "m003_aqualing",
+      "min_lv": 4,
+      "max_lv": 6,
+      "weight": 15
+    }
+  ],
+  "rate": 0.2
+}

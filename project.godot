@@ -26,6 +26,9 @@ EncounterSystem="*res://scripts/core/systems/EncounterSystem.gd"
 BattleSystem="*res://scripts/core/systems/BattleSystem.gd"
 EventSystem="*res://scripts/core/systems/EventSystem.gd"
 PokemonSystem="*res://scripts/core/pokemon/PokemonSystem.gd"
+Transition="*res://scripts/core/Transition.gd"
+InventorySystem="*res://scripts/core/systems/InventorySystem.gd"
+BattleEngineBridge="*res://scripts/core/systems/BattleEngineBridge.gd"
 
 [rendering]
 

@@ -1,0 +1,26 @@
+{
+  "id": "event_trainer_green",
+  "name": "绿衣训练师对战",
+  "trigger": {
+    "type": "talk",
+    "target": "npc_trainer_green"
+  },
+  "steps": [
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_trainer_green"
+    },
+    {
+      "action": "battle",
+      "trainer_id": "trainer_youngster_joey"
+    },
+    {
+      "action": "set_flag",
+      "flag": "trainer_green_defeated",
+      "value": true
+    }
+  ],
+  "conditions": {
+    "flag_trainer_green_defeated": false
+  }
+}

@@ -3,23 +3,352 @@
     "id": "m001_sprouty",
     "name": "苗苗",
     "name_en": "Sprouty",
-    "types": [
-      "grass"
-    ],
-    "base_stats": {
-      "hp": 45,
-      "atk": 49,
-      "def": 49,
-      "spd": 45,
-      "spa": 65,
-      "spd2": 65
-    },
+    "types": ["grass"],
+    "base_stats": {"hp": 45, "atk": 49, "def": 49, "spd": 45, "spa": 65, "spd2": 65},
+    "catch_rate": 45,
     "growth": "medium",
-    "moves": [
-      "tackle",
-      "leaf_burst"
+    "moves": ["tackle", "leaf_burst", "growl"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "growl"},
+      {"level": 7, "move": "leaf_burst"},
+      {"level": 13, "move": "leech_seed"},
+      {"level": 20, "move": "razor_leaf"},
+      {"level": 27, "move": "synthesis"},
+      {"level": 34, "move": "energy_ball"}
     ],
-    "evolves_to": null,
+    "evolution_rules": [
+      {"type": "level", "level": 16, "to": "m002_bloomster"}
+    ],
+    "evolves_to": "m002_bloomster",
     "description": "一只可爱的草系怪物。头顶的叶子会随着心情轻轻摇摆。"
+  },
+  {
+    "id": "m002_bloomster",
+    "name": "花叶兽",
+    "name_en": "Bloomster",
+    "types": ["grass"],
+    "base_stats": {"hp": 60, "atk": 62, "def": 63, "spd": 60, "spa": 80, "spd2": 80},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["tackle", "leaf_burst", "growl", "leech_seed"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "growl"},
+      {"level": 1, "move": "leaf_burst"},
+      {"level": 13, "move": "leech_seed"},
+      {"level": 22, "move": "razor_leaf"},
+      {"level": 30, "move": "synthesis"},
+      {"level": 38, "move": "energy_ball"},
+      {"level": 46, "move": "solar_beam"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 32, "to": "m003_titanbloom"}
+    ],
+    "evolves_to": "m003_titanbloom",
+    "description": "苗苗的进化形态。背上的花蕾即将绽放，能释放更强大的草系能量。"
+  },
+  {
+    "id": "m003_titanbloom",
+    "name": "巨花皇",
+    "name_en": "Titanbloom",
+    "types": ["grass"],
+    "base_stats": {"hp": 80, "atk": 82, "def": 83, "spd": 80, "spa": 100, "spd2": 100},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["petal_dance", "energy_ball", "synthesis", "earth_power"],
+    "learnset": [
+      {"level": 1, "move": "petal_dance"},
+      {"level": 1, "move": "energy_ball"},
+      {"level": 34, "move": "earth_power"},
+      {"level": 45, "move": "leaf_storm"},
+      {"level": 53, "move": "recover"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "花叶兽的最终进化形态。巨大的花朵能吸收阳光并转化为毁灭性的能量。"
+  },
+  {
+    "id": "m004_embercub",
+    "name": "小火熊",
+    "name_en": "Embercub",
+    "types": ["fire"],
+    "base_stats": {"hp": 39, "atk": 52, "def": 43, "spd": 65, "spa": 60, "spd2": 50},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["scratch", "ember", "tail_whip"],
+    "learnset": [
+      {"level": 1, "move": "scratch"},
+      {"level": 1, "move": "growl"},
+      {"level": 7, "move": "ember"},
+      {"level": 13, "move": "smokescreen"},
+      {"level": 20, "move": "fire_fang"},
+      {"level": 27, "move": "flame_wheel"},
+      {"level": 34, "move": "flamethrower"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 16, "to": "m005_inferbear"}
+    ],
+    "evolves_to": "m005_inferbear",
+    "description": "火系初学者怪物。尾巴上的火焰代表着它的生命力。"
+  },
+  {
+    "id": "m005_inferbear",
+    "name": "烈焰熊",
+    "name_en": "Inferbear",
+    "types": ["fire"],
+    "base_stats": {"hp": 58, "atk": 64, "def": 58, "spd": 80, "spa": 80, "spd2": 65},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["scratch", "ember", "smokescreen", "fire_fang"],
+    "learnset": [
+      {"level": 1, "move": "scratch"},
+      {"level": 1, "move": "ember"},
+      {"level": 13, "move": "smokescreen"},
+      {"level": 22, "move": "fire_fang"},
+      {"level": 30, "move": "flame_wheel"},
+      {"level": 38, "move": "flamethrower"},
+      {"level": 46, "move": "flare_blitz"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 36, "to": "m006_volcanic bear"}
+    ],
+    "evolves_to": "m006_volcanic_bear",
+    "description": "小火熊的进化形态。身上的火焰更加旺盛，能喷射高温火焰。"
+  },
+  {
+    "id": "m006_volcanic_bear",
+    "name": "火山巨熊",
+    "name_en": "Volcanic Bear",
+    "types": ["fire"],
+    "base_stats": {"hp": 78, "atk": 84, "def": 78, "spd": 100, "spa": 109, "spd2": 85},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["flare_blitz", "earthquake", "wild_charge", "crunch"],
+    "learnset": [
+      {"level": 1, "move": "flare_blitz"},
+      {"level": 1, "move": "earthquake"},
+      {"level": 36, "move": "wild_charge"},
+      {"level": 47, "move": "blast_burn"},
+      {"level": 55, "move": "inferno"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "烈焰熊的最终进化形态。如同行走的火山，能引发烈焰风暴。"
+  },
+  {
+    "id": "m007_aqualing",
+    "name": "小水灵",
+    "name_en": "Aqualing",
+    "types": ["water"],
+    "base_stats": {"hp": 44, "atk": 48, "def": 65, "spd": 43, "spa": 50, "spd2": 64},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["tackle", "water_gun", "withdraw"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "tail_whip"},
+      {"level": 7, "move": "water_gun"},
+      {"level": 13, "move": "withdraw"},
+      {"level": 20, "move": "bubble"},
+      {"level": 27, "move": "aqua_jet"},
+      {"level": 34, "move": "surf"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 16, "to": "m008_aquador"}
+    ],
+    "evolves_to": "m008_aquador",
+    "description": "水系初学者怪物。喜欢生活在清澈的水边。"
+  },
+  {
+    "id": "m008_aquador",
+    "name": "水灵兽",
+    "name_en": "Aquador",
+    "types": ["water"],
+    "base_stats": {"hp": 59, "atk": 63, "def": 80, "spd": 58, "spa": 65, "spd2": 80},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["tackle", "water_gun", "withdraw", "bubble"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "water_gun"},
+      {"level": 13, "move": "withdraw"},
+      {"level": 22, "move": "bubble"},
+      {"level": 30, "move": "aqua_jet"},
+      {"level": 38, "move": "surf"},
+      {"level": 46, "move": "hydro_pump"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 36, "to": "m009_hydrotitan"}
+    ],
+    "evolves_to": "m009_hydrotitan",
+    "description": "小水灵的进化形态。能操控水流进行攻击。"
+  },
+  {
+    "id": "m009_hydrotitan",
+    "name": "海洋泰坦",
+    "name_en": "Hydrotitan",
+    "types": ["water"],
+    "base_stats": {"hp": 79, "atk": 83, "def": 100, "spd": 78, "spa": 85, "spd2": 105},
+    "catch_rate": 45,
+    "growth": "medium",
+    "moves": ["hydro_pump", "ice_beam", "surf", "flash_cannon"],
+    "learnset": [
+      {"level": 1, "move": "hydro_pump"},
+      {"level": 1, "move": "ice_beam"},
+      {"level": 36, "move": "flash_cannon"},
+      {"level": 47, "move": "hydro_cannon"},
+      {"level": 55, "move": "sheer_cold"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "水灵兽的最终进化形态。拥有操控海洋的力量。"
+  },
+  {
+    "id": "m010_bugnome",
+    "name": "虫虫",
+    "name_en": "Bugnome",
+    "types": ["bug"],
+    "base_stats": {"hp": 35, "atk": 46, "def": 40, "spd": 55, "spa": 25, "spd2": 25},
+    "catch_rate": 255,
+    "growth": "fast",
+    "moves": ["tackle", "string_shot", "bug_bite"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "string_shot"},
+      {"level": 7, "move": "bug_bite"},
+      {"level": 10, "move": "harden"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 10, "to": "m011_cocoon"}
+    ],
+    "evolves_to": "m011_cocoon",
+    "description": "常见的虫系怪物。虽然弱小但进化后会很强大。"
+  },
+  {
+    "id": "m011_cocoon",
+    "name": "茧蛹",
+    "name_en": "Cocoon",
+    "types": ["bug"],
+    "base_stats": {"hp": 50, "atk": 20, "def": 55, "spd": 20, "spa": 20, "spd2": 25},
+    "catch_rate": 120,
+    "growth": "fast",
+    "moves": ["harden"],
+    "learnset": [
+      {"level": 1, "move": "harden"},
+      {"level": 7, "move": "iron_defense"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 14, "to": "m012_butterfly"}
+    ],
+    "evolves_to": "m012_butterfly",
+    "description": "虫虫的进化形态。在茧中积蓄力量准备蜕变。"
+  },
+  {
+    "id": "m012_butterfly",
+    "name": "幻彩蝶",
+    "name_en": "Butterfly",
+    "types": ["bug", "flying"],
+    "base_stats": {"hp": 60, "atk": 45, "def": 50, "spd": 90, "spa": 90, "spd2": 80},
+    "catch_rate": 45,
+    "growth": "fast",
+    "moves": ["gust", "confusion", "poison_powder", "stun_spore"],
+    "learnset": [
+      {"level": 1, "move": "gust"},
+      {"level": 1, "move": "confusion"},
+      {"level": 14, "move": "poison_powder"},
+      {"level": 16, "move": "stun_spore"},
+      {"level": 20, "move": "psybeam"},
+      {"level": 25, "move": "silver_wind"},
+      {"level": 30, "move": "bug_buzz"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "茧蛹的最终进化形态。翅膀上的鳞粉能让人产生幻觉。"
+  },
+  {
+    "id": "m013_furball",
+    "name": "毛球",
+    "name_en": "Furball",
+    "types": ["normal"],
+    "base_stats": {"hp": 40, "atk": 45, "def": 40, "spd": 50, "spa": 35, "spd2": 40},
+    "catch_rate": 255,
+    "growth": "fast",
+    "moves": ["tackle", "growl", "quick_attack"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "growl"},
+      {"level": 7, "move": "quick_attack"},
+      {"level": 13, "move": "bite"},
+      {"level": 20, "move": "hyper_fang"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 20, "to": "m014_furbeast"}
+    ],
+    "evolves_to": "m014_furbeast",
+    "description": "毛茸茸的一般系怪物。性格温顺，很受训练师欢迎。"
+  },
+  {
+    "id": "m014_furbeast",
+    "name": "狂暴兽",
+    "name_en": "Furbeast",
+    "types": ["normal"],
+    "base_stats": {"hp": 85, "atk": 90, "def": 75, "spd": 85, "spa": 55, "spd2": 70},
+    "catch_rate": 90,
+    "growth": "fast",
+    "moves": ["slash", "crunch", "hyper_fang", "swords_dance"],
+    "learnset": [
+      {"level": 1, "move": "slash"},
+      {"level": 1, "move": "crunch"},
+      {"level": 20, "move": "hyper_fang"},
+      {"level": 28, "move": "swords_dance"},
+      {"level": 36, "move": "double_edge"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "毛球的进化形态。性格变得暴躁，攻击力大幅提升。"
+  },
+  {
+    "id": "m015_rockling",
+    "name": "小石怪",
+    "name_en": "Rockling",
+    "types": ["rock"],
+    "base_stats": {"hp": 40, "atk": 80, "def": 100, "spd": 20, "spa": 30, "spd2": 30},
+    "catch_rate": 150,
+    "growth": "slow",
+    "moves": ["tackle", "rock_throw", "harden"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "harden"},
+      {"level": 7, "move": "rock_throw"},
+      {"level": 13, "move": "rock_tomb"},
+      {"level": 20, "move": "rock_blast"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 25, "to": "m016_rockgolem"}
+    ],
+    "evolves_to": "m016_rockgolem",
+    "description": "岩石系怪物。身体由坚硬的矿石构成。"
+  },
+  {
+    "id": "m016_rockgolem",
+    "name": "岩石巨像",
+    "name_en": "Rockgolem",
+    "types": ["rock", "ground"],
+    "base_stats": {"hp": 60, "atk": 110, "def": 130, "spd": 35, "spa": 45, "spd2": 65},
+    "catch_rate": 90,
+    "growth": "slow",
+    "moves": ["earthquake", "stone_edge", "iron_defense", "explosion"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 1, "move": "rock_throw"},
+      {"level": 25, "move": "earthquake"},
+      {"level": 33, "move": "stone_edge"},
+      {"level": 41, "move": "iron_defense"},
+      {"level": 50, "move": "explosion"}
+    ],
+    "evolution_rules": [],
+    "evolves_to": null,
+    "description": "小石怪的进化形态。如同一座移动的山峰，防御力极高。"
   }
 ]

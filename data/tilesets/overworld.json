@@ -69,22 +69,22 @@
     {
       "index": 9,
       "tags": [
-        "wall",
+        "water",
         "blocked"
       ]
     },
     {
       "index": 10,
       "tags": [
-        "wall",
+        "water",
         "blocked"
       ]
     },
     {
       "index": 11,
       "tags": [
-        "wall",
-        "blocked"
+        "ground",
+        "walkable"
       ]
     },
     {
@@ -97,15 +97,15 @@
     {
       "index": 13,
       "tags": [
-        "door",
-        "interactable"
+        "wall",
+        "blocked"
       ]
     },
     {
       "index": 14,
       "tags": [
-        "ground",
-        "walkable"
+        "wall",
+        "blocked"
       ]
     },
     {
@@ -113,6 +113,3478 @@
       "tags": [
         "sign",
         "interactable"
+      ]
+    },
+    {
+      "index": 16,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 17,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 18,
+      "tags": [
+        "door",
+        "interactable"
+      ]
+    },
+    {
+      "index": 19,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 20,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 21,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 22,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 23,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 24,
+      "tags": [
+        "furniture",
+        "blocked"
+      ]
+    },
+    {
+      "index": 25,
+      "tags": [
+        "furniture",
+        "blocked"
+      ]
+    },
+    {
+      "index": 26,
+      "tags": [
+        "furniture",
+        "blocked"
+      ]
+    },
+    {
+      "index": 27,
+      "tags": [
+        "furniture",
+        "blocked"
+      ]
+    },
+    {
+      "index": 28,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 29,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 30,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 31,
+      "tags": [
+        "wall",
+        "blocked"
+      ]
+    },
+    {
+      "index": 32,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 33,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 34,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 35,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 36,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 37,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 38,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 39,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 40,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 41,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 42,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 43,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 44,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 45,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 46,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 47,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 48,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 49,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 50,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 51,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 52,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 53,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 54,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 55,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 56,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 57,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 58,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 59,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 60,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 61,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 62,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 63,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 64,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 65,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 66,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 67,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 68,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 69,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 70,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 71,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 72,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 73,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 74,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 75,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 76,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 77,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 78,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 79,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 80,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 81,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 82,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 83,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 84,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 85,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 86,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 87,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 88,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 89,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 90,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 91,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 92,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 93,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 94,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 95,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 96,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 97,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 98,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 99,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 100,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 101,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 102,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 103,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 104,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 105,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 106,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 107,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 108,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 109,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 110,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 111,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 112,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 113,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 114,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 115,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 116,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 117,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 118,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 119,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 120,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 121,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 122,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 123,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 124,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 125,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 126,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 127,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 128,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 129,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 130,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 131,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 132,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 133,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 134,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 135,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 136,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 137,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 138,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 139,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 140,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 141,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 142,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 143,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 144,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 145,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 146,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 147,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 148,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 149,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 150,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 151,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 152,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 153,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 154,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 155,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 156,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 157,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 158,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 159,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 160,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 161,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 162,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 163,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 164,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 165,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 166,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 167,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 168,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 169,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 170,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 171,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 172,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 173,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 174,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 175,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 176,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 177,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 178,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 179,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 180,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 181,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 182,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 183,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 184,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 185,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 186,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 187,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 188,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 189,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 190,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 191,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 192,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 193,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 194,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 195,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 196,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 197,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 198,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 199,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 200,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 201,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 202,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 203,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 204,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 205,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 206,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 207,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 208,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 209,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 210,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 211,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 212,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 213,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 214,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 215,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 216,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 217,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 218,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 219,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 220,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 221,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 222,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 223,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 224,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 225,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 226,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 227,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 228,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 229,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 230,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 231,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 232,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 233,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 234,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 235,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 236,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 237,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 238,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 239,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 240,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 241,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 242,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 243,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 244,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 245,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 246,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 247,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 248,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 249,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 250,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 251,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 252,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 253,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 254,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 255,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 256,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 257,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 258,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 259,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 260,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 261,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 262,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 263,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 264,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 265,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 266,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 267,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 268,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 269,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 270,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 271,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 272,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 273,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 274,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 275,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 276,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 277,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 278,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 279,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 280,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 281,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 282,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 283,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 284,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 285,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 286,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 287,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 288,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 289,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 290,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 291,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 292,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 293,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 294,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 295,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 296,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 297,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 298,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 299,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 300,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 301,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 302,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 303,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 304,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 305,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 306,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 307,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 308,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 309,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 310,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 311,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 312,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 313,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 314,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 315,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 316,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 317,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 318,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 319,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 320,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 321,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 322,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 323,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 324,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 325,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 326,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 327,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 328,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 329,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 330,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 331,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 332,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 333,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 334,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 335,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 336,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 337,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 338,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 339,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 340,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 341,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 342,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 343,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 344,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 345,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 346,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 347,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 348,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 349,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 350,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 351,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 352,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 353,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 354,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 355,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 356,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 357,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 358,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 359,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 360,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 361,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 362,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 363,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 364,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 365,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 366,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 367,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 368,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 369,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 370,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 371,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 372,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 373,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 374,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 375,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 376,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 377,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 378,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 379,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 380,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 381,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 382,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 383,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 384,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 385,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 386,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 387,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 388,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 389,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 390,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 391,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 392,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 393,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 394,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 395,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 396,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 397,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 398,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 399,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 400,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 401,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 402,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 403,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 404,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 405,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 406,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 407,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 408,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 409,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 410,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 411,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 412,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 413,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 414,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 415,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 416,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 417,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 418,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 419,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 420,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 421,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 422,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 423,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 424,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 425,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 426,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 427,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 428,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 429,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 430,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 431,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 432,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 433,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 434,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 435,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 436,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 437,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 438,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 439,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 440,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 441,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 442,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 443,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 444,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 445,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 446,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 447,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 448,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 449,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 450,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 451,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 452,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 453,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 454,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 455,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 456,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 457,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 458,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 459,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 460,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 461,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 462,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 463,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 464,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 465,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 466,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 467,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 468,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 469,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 470,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 471,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 472,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 473,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 474,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 475,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 476,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 477,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 478,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 479,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 480,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 481,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 482,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 483,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 484,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 485,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 486,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 487,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 488,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 489,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 490,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 491,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 492,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 493,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 494,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 495,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 496,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 497,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 498,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 499,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 500,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 501,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 502,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 503,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 504,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 505,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 506,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 507,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 508,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 509,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 510,
+      "tags": [
+        "ground",
+        "walkable"
+      ]
+    },
+    {
+      "index": 511,
+      "tags": [
+        "ground",
+        "walkable"
       ]
     }
   ]

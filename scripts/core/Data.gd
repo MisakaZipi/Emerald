@@ -3,11 +3,15 @@ extends Node
 var _cache: Dictionary = {}
 var _npcs: Dictionary = {}
 var _dialogues: Dictionary = {}
+var _items: Dictionary = {}
+var _trainers: Dictionary = {}
 
 func _ready() -> void:
 	_load_npcs()
 	_load_dialogues()
 	_load_input_map()
+	_load_items()
+	_load_trainers()
 
 func _load_npcs() -> void:
 	var list = load_json("res://data/npcs/npcs.json")
@@ -33,7 +37,7 @@ func _load_dialogues() -> void:
 			continue
 		if not file.ends_with(".json"):
 			continue
-		var path := "res://data/dialogue/%s" % file
+		var path: String = "res://data/dialogue/%s" % file
 		var data = load_json(path)
 		if data is Dictionary and data.has("id"):
 			_dialogues[String(data["id"])] = data
@@ -82,6 +86,30 @@ func _apply_input_map(map_data: Dictionary) -> void:
 			ev.keycode = code
 			InputMap.action_add_event(action, ev)
 
+func _load_items() -> void:
+	var list = load_json("res://data/items/items.json")
+	if list == null:
+		return
+	_items.clear()
+	for item in list:
+		if item is Dictionary and item.has("id"):
+			_items[String(item["id"])] = item
+
+func _load_trainers() -> void:
+	var list = load_json("res://data/trainers/trainers.json")
+	if list == null:
+		return
+	_trainers.clear()
+	for trainer in list:
+		if trainer is Dictionary and trainer.has("id"):
+			_trainers[String(trainer["id"])] = trainer
+
+func get_item(id: String) -> Dictionary:
+	return _items.get(id, {})
+
+func get_trainer(id: String) -> Dictionary:
+	return _trainers.get(id, {})
+
 func to_res_path(path: String) -> String:
 	if path.begins_with("res://"):
 		return path
@@ -116,3 +144,54 @@ func get_npc(id: String) -> Dictionary:
 	if _npcs.has(id):
 		return _npcs[id]
 	return {}
+
+# 宝可梦数据缓存
+var _species_cache: Dictionary = {}
+# 技能数据缓存
+var _moves_cache: Dictionary = {}
+
+func _load_species() -> void:
+	var list = load_json("res://data/monsters/monsters.json")
+	if list == null:
+		return
+	_species_cache.clear()
+	for species in list:
+		if species is Dictionary and species.has("id"):
+			_species_cache[String(species["id"])] = species
+
+func _load_moves() -> void:
+	var list = load_json("res://data/moves/moves.json")
+	if list == null:
+		return
+	_moves_cache.clear()
+	for move in list:
+		if move is Dictionary and move.has("id"):
+			_moves_cache[String(move["id"])] = move
+
+func get_species(id: String) -> Dictionary:
+	# 延迟加载物种数据
+	if _species_cache.is_empty():
+		_load_species()
+	return _species_cache.get(id, {})
+
+func get_all_species() -> Array:
+	if _species_cache.is_empty():
+		_load_species()
+	var result: Array = []
+	for key in _species_cache.keys():
+		result.append(_species_cache[key])
+	return result
+
+func get_move(id: String) -> Dictionary:
+	# 延迟加载技能数据
+	if _moves_cache.is_empty():
+		_load_moves()
+	return _moves_cache.get(id, {})
+
+func get_all_moves() -> Array:
+	if _moves_cache.is_empty():
+		_load_moves()
+	var result: Array = []
+	for key in _moves_cache.keys():
+		result.append(_moves_cache[key])
+	return result

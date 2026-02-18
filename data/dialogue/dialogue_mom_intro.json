@@ -1,0 +1,22 @@
+{
+  "id": "dialogue_mom_intro",
+  "lines": [
+    {
+      "speaker": "妈妈",
+      "text": "早安，我的孩子！今天是个适合冒险的好日子。",
+      "portrait": "assets/portraits/npc_mom.png"
+    },
+    {
+      "speaker": "妈妈",
+      "text": "我们的小镇虽小，但充满了温馨。"
+    },
+    {
+      "speaker": "妈妈",
+      "text": "听说镇子东边的草丛里偶尔会出现野生的怪物..."
+    },
+    {
+      "speaker": "妈妈",
+      "text": "如果你准备好了，就从右边的出口出发吧！路上小心哦~"
+    }
+  ]
+}

@@ -1,9 +1,10 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://scripts/Main.gd" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/world/World.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/battle/Battle.tscn" id="3"]
 [ext_resource type="PackedScene" path="res://scenes/ui/DialogueBox.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/BagMenu.tscn" id="5"]
 
 [node name="Main" type="Node2D"]
 script = ExtResource("1")
@@ -14,3 +15,5 @@ script = ExtResource("1")
 visible = false
 
 [node name="DialogueBox" parent="." instance=ExtResource("4")]
+
+[node name="BagMenu" parent="." instance=ExtResource("5")]

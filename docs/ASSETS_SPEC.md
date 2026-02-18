@@ -194,6 +194,13 @@ data/
     "base_stats": {"hp": 45, "atk": 49, "def": 49, "spd": 45, "spa": 65, "spd2": 65},
     "growth": "medium",
     "moves": ["tackle", "leaf_burst"],
+    "learnset": [
+      {"level": 1, "move": "tackle"},
+      {"level": 7, "move": "leaf_burst"}
+    ],
+    "evolution_rules": [
+      {"type": "level", "level": 16, "to": "m002_blossom"}
+    ],
     "evolves_to": "m002_blossom"
   }
 ]
@@ -212,10 +219,16 @@ data/
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "effects": []
+    "priority": 0,
+    "target": "enemy",
+    "effect_script": "damage/basic"
   }
 ]
 ```
+说明：
+- `effect_script` 用于战斗效果脚本（如 `damage/basic`, `stat/lower_atk`, `status/poison`）。
+- `priority` 为招式优先级（默认 0）。
+- `target` 可为 `enemy` / `self` / `all_enemies`。
 
 ### 7.4 遭遇表
 路径：`data/encounters/<map_id>.json`
@@ -293,3 +306,8 @@ data/
 
 ## 13. 变更记录
 - 2026-02-17：新增 `spawn` 字段、对话 `portrait` 扩展说明、战斗背景/特效资源规范。
+- 2026-02-18：战斗状态图标扩展至 12 个；可交互物件扩展并记录变体命名。
+- 2026-02-18：招式改用 `effect_script`；怪物增加 `learnset` 与 `evolution_rules` 规范。
+
+## 14. 素材缺口（待补清单）
+详见：`docs/ASSETS_GAP_SPEC.md`

@@ -884,13 +884,17 @@
       ]
     }
   ],
+  "spawn": [
+    3,
+    10
+  ],
   "events": [
     {
       "id": "ev_npc_mom",
       "type": "npc",
       "pos": [
         4,
-        12
+        10
       ],
       "npc_id": "npc_mom"
     },
@@ -902,17 +906,37 @@
         5
       ],
       "text": "绿叶镇 - 冒险开始的地方"
+    },
+    {
+      "id": "ev_chest_1",
+      "type": "object",
+      "pos": [
+        8,
+        12
+      ],
+      "object_id": "obj_chest_1",
+      "sprite": "obj_chest_closed"
+    },
+    {
+      "id": "ev_hidden_item_1",
+      "type": "object",
+      "pos": [
+        14,
+        8
+      ],
+      "object_id": "obj_hidden_item_1",
+      "sprite": "obj_hidden_door"
     }
   ],
   "exits": [
     {
       "to": "map_route_01",
       "from": [
-        23,
+        22,
         16
       ],
       "to_pos": [
-        0,
+        1,
         16
       ]
     }

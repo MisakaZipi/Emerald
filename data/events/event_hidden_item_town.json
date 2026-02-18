@@ -1,0 +1,31 @@
+{
+  "id": "event_hidden_item_town",
+  "name": "城镇隐藏道具",
+  "trigger": {
+    "type": "interact",
+    "object": "obj_hidden_item_1"
+  },
+  "steps": [
+    {
+      "action": "play_sfx",
+      "sfx": "item_found"
+    },
+    {
+      "action": "give_item",
+      "item_id": "potion",
+      "count": 1
+    },
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_found_item"
+    },
+    {
+      "action": "set_flag",
+      "flag": "hidden_item_1_taken",
+      "value": true
+    }
+  ],
+  "conditions": {
+    "flag_hidden_item_1_taken": false
+  }
+}

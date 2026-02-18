@@ -1,0 +1,145 @@
+[
+  {
+    "id": "quest_first_steps",
+    "name": "第一次出发",
+    "description": "从妈妈那里获得祝福，开始你的冒险之旅",
+    "steps": [
+      {
+        "id": "talk_to_mom",
+        "type": "talk",
+        "target": "npc_mom",
+        "description": "与妈妈对话"
+      },
+      {
+        "id": "leave_town",
+        "type": "enter_map",
+        "target": "map_route_01",
+        "description": "离开城镇"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "item",
+        "item_id": "potion",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "quest_starter_choice",
+    "name": "选择伙伴",
+    "description": "从大木博士那里获得你的第一只怪物",
+    "steps": [
+      {
+        "id": "visit_lab",
+        "type": "enter_map",
+        "target": "map_lab",
+        "description": "前往博士的研究所"
+      },
+      {
+        "id": "talk_to_professor",
+        "type": "talk",
+        "target": "npc_professor",
+        "description": "与博士对话"
+      },
+      {
+        "id": "choose_starter",
+        "type": "choose_monster",
+        "description": "选择你的初始怪物"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "monster",
+        "monster_id": "m001_sprouty",
+        "level": 5
+      }
+    ]
+  },
+  {
+    "id": "quest_rival_challenge",
+    "name": "宿敌的挑战",
+    "description": "在1号道路击败你的宿敌小绿",
+    "steps": [
+      {
+        "id": "meet_rival",
+        "type": "trigger_event",
+        "target": "event_rival_first_battle",
+        "description": "与宿敌相遇"
+      },
+      {
+        "id": "defeat_rival",
+        "type": "win_battle",
+        "target": "trainer_rival_1",
+        "description": "击败宿敌"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "exp",
+        "amount": 100
+      }
+    ]
+  },
+  {
+    "id": "quest_first_badge",
+    "name": "第一个徽章",
+    "description": "挑战岩石系道馆，获得第一个徽章",
+    "steps": [
+      {
+        "id": "reach_gym",
+        "type": "enter_map",
+        "target": "map_gym",
+        "description": "到达道馆"
+      },
+      {
+        "id": "defeat_trainers",
+        "type": "win_battles",
+        "count": 3,
+        "description": "击败道馆内的训练师"
+      },
+      {
+        "id": "defeat_leader",
+        "type": "win_battle",
+        "target": "trainer_leader_brock",
+        "description": "击败道馆首领"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "badge",
+        "badge_id": "badge_rock"
+      },
+      {
+        "type": "money",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "quest_catch_monster",
+    "name": "捕捉训练",
+    "description": "使用怪兽球捕捉一只野生怪物",
+    "steps": [
+      {
+        "id": "get_balls",
+        "type": "obtain_item",
+        "item_id": "monster_ball",
+        "count": 5,
+        "description": "获得怪兽球"
+      },
+      {
+        "id": "catch_monster",
+        "type": "catch_monster",
+        "description": "捕捉野生怪物"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "item",
+        "item_id": "monster_ball",
+        "count": 10
+      }
+    ]
+  }
+]

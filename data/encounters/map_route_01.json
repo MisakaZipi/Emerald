@@ -1,0 +1,24 @@
+{
+  "map_id": "map_route_01",
+  "encounters": [
+    {
+      "monster_id": "m001_sprouty",
+      "min_lv": 3,
+      "max_lv": 5,
+      "weight": 30
+    },
+    {
+      "monster_id": "m004_bugnome",
+      "min_lv": 2,
+      "max_lv": 4,
+      "weight": 40
+    },
+    {
+      "monster_id": "m005_furball",
+      "min_lv": 3,
+      "max_lv": 5,
+      "weight": 30
+    }
+  ],
+  "rate": 0.15
+}

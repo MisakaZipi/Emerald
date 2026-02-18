@@ -1,0 +1,36 @@
+{
+  "id": "event_chest_first",
+  "name": "首次打开宝箱",
+  "trigger": {
+    "type": "interact",
+    "object": "obj_chest_1"
+  },
+  "steps": [
+    {
+      "action": "change_sprite",
+      "object": "obj_chest_1",
+      "to": "obj_chest_open"
+    },
+    {
+      "action": "play_sfx",
+      "sfx": "chest_open"
+    },
+    {
+      "action": "give_item",
+      "item_id": "super_potion",
+      "count": 2
+    },
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_chest_open"
+    },
+    {
+      "action": "set_flag",
+      "flag": "chest_1_opened",
+      "value": true
+    }
+  ],
+  "conditions": {
+    "flag_chest_1_opened": false
+  }
+}

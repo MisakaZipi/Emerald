@@ -28,6 +28,9 @@ func _load_moves() -> void:
 func get_species(id: String) -> Dictionary:
     return _species.get(id, {})
 
+func get_move(id: String) -> Dictionary:
+    return _moves.get(id, {})
+
 func create_instance(id: String, level: int) -> PokemonInstance:
     var species := get_species(id)
     if species.is_empty():

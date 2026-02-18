@@ -1,0 +1,18 @@
+{
+  "id": "dialogue_shopkeeper",
+  "lines": [
+    {
+      "speaker": "店员",
+      "text": "欢迎光临友好商店！",
+      "portrait": "assets/portraits/npc_shopkeeper.png"
+    },
+    {
+      "speaker": "店员",
+      "text": "这里有各种道具，从伤药到怪兽球应有尽有。"
+    },
+    {
+      "speaker": "店员",
+      "text": "出门冒险一定要准备充足哦！"
+    }
+  ]
+}

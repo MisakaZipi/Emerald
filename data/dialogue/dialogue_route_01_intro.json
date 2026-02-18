@@ -1,0 +1,13 @@
+{
+  "id": "dialogue_route_01_intro",
+  "lines": [
+    {
+      "speaker": "系统",
+      "text": "你来到了1号道路。"
+    },
+    {
+      "speaker": "系统",
+      "text": "草丛中可能潜伏着野生怪物，要小心！"
+    }
+  ]
+}

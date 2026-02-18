@@ -1,0 +1,31 @@
+{
+  "id": "event_first_monster",
+  "name": "获得第一只怪物",
+  "trigger": {
+    "type": "talk",
+    "target": "npc_professor"
+  },
+  "steps": [
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_professor_give"
+    },
+    {
+      "action": "give_monster",
+      "monster_id": "m001_sprouty",
+      "level": 5
+    },
+    {
+      "action": "set_flag",
+      "flag": "has_starter",
+      "value": true
+    },
+    {
+      "action": "dialogue",
+      "dialogue_id": "dialogue_professor_after"
+    }
+  ],
+  "conditions": {
+    "flag_has_starter": false
+  }
+}

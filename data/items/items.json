@@ -5,13 +5,13 @@
     "name_en": "Potion",
     "type": "consumable",
     "desc": "恢复一只怪物 20 HP。",
+    "price": 100,
     "effects": [
       {
         "type": "heal_hp",
         "value": 20
       }
-    ],
-    "price": 100
+    ]
   },
   {
     "id": "super_potion",
@@ -19,27 +19,68 @@
     "name_en": "Super Potion",
     "type": "consumable",
     "desc": "恢复一只怪物 50 HP。",
+    "price": 300,
     "effects": [
       {
         "type": "heal_hp",
         "value": 50
       }
-    ],
-    "price": 300
+    ]
   },
   {
-    "id": "monster_ball",
-    "name": "怪兽球",
-    "name_en": "Monster Ball",
-    "type": "ball",
-    "desc": "用于捕捉野生怪物的道具。",
+    "id": "hyper_potion",
+    "name": "厉害伤药",
+    "name_en": "Hyper Potion",
+    "type": "consumable",
+    "desc": "恢复一只怪物 120 HP。",
+    "price": 700,
     "effects": [
       {
-        "type": "catch",
-        "rate": 1.0
+        "type": "heal_hp",
+        "value": 120
       }
-    ],
-    "price": 200
+    ]
+  },
+  {
+    "id": "max_potion",
+    "name": "全满药",
+    "name_en": "Max Potion",
+    "type": "consumable",
+    "desc": "将一只怪物的 HP 完全恢复。",
+    "price": 1500,
+    "effects": [
+      {
+        "type": "heal_hp",
+        "value": 999
+      }
+    ]
+  },
+  {
+    "id": "revive",
+    "name": "活力碎片",
+    "name_en": "Revive",
+    "type": "consumable",
+    "desc": "让一只濒死的怪物恢复一半 HP。",
+    "price": 1000,
+    "effects": [
+      {
+        "type": "revive",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "full_restore",
+    "name": "全复药",
+    "name_en": "Full Restore",
+    "type": "consumable",
+    "desc": "完全恢复一只怪物的 HP 并治愈异常状态。",
+    "price": 2000,
+    "effects": [
+      {
+        "type": "heal_full"
+      }
+    ]
   },
   {
     "id": "berry",
@@ -47,12 +88,152 @@
     "name_en": "Berry",
     "type": "consumable",
     "desc": "携带后，在危急时自动恢复 10 HP。",
+    "price": 50,
     "effects": [
       {
         "type": "heal_hp",
         "value": 10
       }
-    ],
-    "price": 50
+    ]
+  },
+  {
+    "id": "monster_ball",
+    "name": "怪兽球",
+    "name_en": "Monster Ball",
+    "type": "ball",
+    "desc": "用于捕捉野生怪物的基本道具。",
+    "price": 200,
+    "effects": [
+      {
+        "type": "catch",
+        "rate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "great_ball",
+    "name": "超级球",
+    "name_en": "Great Ball",
+    "type": "ball",
+    "desc": "比怪兽球更容易捕捉怪物。",
+    "price": 600,
+    "effects": [
+      {
+        "type": "catch",
+        "rate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "ultra_ball",
+    "name": "高级球",
+    "name_en": "Ultra Ball",
+    "type": "ball",
+    "desc": "非常容易捕捉怪物的高级球。",
+    "price": 1200,
+    "effects": [
+      {
+        "type": "catch",
+        "rate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "master_ball",
+    "name": "大师球",
+    "name_en": "Master Ball",
+    "type": "ball",
+    "desc": "必定能捕捉到野生怪物。",
+    "price": 0,
+    "effects": [
+      {
+        "type": "catch",
+        "rate": 255.0
+      }
+    ]
+  },
+  {
+    "id": "x_attack",
+    "name": "力量强化",
+    "name_en": "X Attack",
+    "type": "battle",
+    "desc": "战斗中提高攻击力。",
+    "price": 500,
+    "effects": [
+      {
+        "type": "stat_up",
+        "stat": "atk",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "x_defense",
+    "name": "防御强化",
+    "name_en": "X Defense",
+    "type": "battle",
+    "desc": "战斗中提高防御力。",
+    "price": 500,
+    "effects": [
+      {
+        "type": "stat_up",
+        "stat": "def",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "x_speed",
+    "name": "速度强化",
+    "name_en": "X Speed",
+    "type": "battle",
+    "desc": "战斗中提高速度。",
+    "price": 500,
+    "effects": [
+      {
+        "type": "stat_up",
+        "stat": "spd",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "x_special",
+    "name": "特攻强化",
+    "name_en": "X Special",
+    "type": "battle",
+    "desc": "战斗中提高特攻。",
+    "price": 500,
+    "effects": [
+      {
+        "type": "stat_up",
+        "stat": "spa",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "town_map",
+    "name": "城镇地图",
+    "name_en": "Town Map",
+    "type": "key",
+    "desc": "可以查看整个地区的地图。",
+    "price": 0
+  },
+  {
+    "id": "bicycle",
+    "name": "自行车",
+    "name_en": "Bicycle",
+    "type": "key",
+    "desc": "可以比跑步更快的移动。",
+    "price": 0
+  },
+  {
+    "id": "fishing_rod",
+    "name": "钓竿",
+    "name_en": "Fishing Rod",
+    "type": "key",
+    "desc": "可以在水边垂钓。",
+    "price": 0
   }
 ]

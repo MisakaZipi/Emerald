@@ -1,0 +1,37 @@
+{
+  "id": "event_gym_challenge",
+  "name": "道馆挑战",
+  "trigger": {
+    "type": "talk",
+    "target": "npc_gym_guard"
+  },
+  "steps": [
+    {
+      "action": "check_badge",
+      "badge": "badge_rock"
+    },
+    {
+      "action": "branch",
+      "if_has_badge": [
+        {
+          "action": "dialogue",
+          "dialogue_id": "dialogue_gym_already_won"
+        }
+      ],
+      "else": [
+        {
+          "action": "dialogue",
+          "dialogue_id": "dialogue_gym_challenge"
+        },
+        {
+          "action": "warp",
+          "to_map": "map_gym_interior",
+          "to_pos": [
+            8,
+            14
+          ]
+        }
+      ]
+    }
+  ]
+}

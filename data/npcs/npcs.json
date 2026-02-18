@@ -5,5 +5,40 @@
     "sprite": "assets/characters/npc_mom.png",
     "facing": "down",
     "dialogue": "dialogue_mom_intro"
+  },
+  {
+    "id": "npc_villager_01",
+    "name": "村民",
+    "sprite": "assets/characters/npc_villager_01.png",
+    "facing": "down",
+    "dialogue": "dialogue_villager_hint"
+  },
+  {
+    "id": "npc_villager_02",
+    "name": "老爷爷",
+    "sprite": "assets/characters/npc_villager_02.png",
+    "facing": "down",
+    "dialogue": "dialogue_old_man"
+  },
+  {
+    "id": "npc_shopkeeper",
+    "name": "店员",
+    "sprite": "assets/characters/npc_shopkeeper.png",
+    "facing": "down",
+    "dialogue": "dialogue_shopkeeper"
+  },
+  {
+    "id": "npc_nurse",
+    "name": "护士",
+    "sprite": "assets/characters/npc_nurse.png",
+    "facing": "down",
+    "dialogue": "dialogue_nurse"
+  },
+  {
+    "id": "npc_trainer_green",
+    "name": "绿衣训练师",
+    "sprite": "assets/characters/npc_trainer_green.png",
+    "facing": "left",
+    "dialogue": "dialogue_trainer_green"
   }
 ]

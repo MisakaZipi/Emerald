@@ -1,0 +1,18 @@
+{
+  "id": "dialogue_nurse",
+  "lines": [
+    {
+      "speaker": "护士",
+      "text": "欢迎来到怪物中心！",
+      "portrait": "assets/portraits/npc_nurse.png"
+    },
+    {
+      "speaker": "护士",
+      "text": "让我看看你的怪物们..."
+    },
+    {
+      "speaker": "护士",
+      "text": "好了！你的怪物们已经恢复活力了！"
+    }
+  ]
+}

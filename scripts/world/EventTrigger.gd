@@ -14,4 +14,7 @@ func _on_body_entered(body: Node) -> void:
     if body is CharacterBody2D:
         _triggered = true
         if trigger_type == "battle":
-            Game.change_state(Game.STATE_BATTLE)
+            var encounter := EncounterSystem.pick_encounter()
+            if encounter.is_empty():
+                return
+            BattleSystem.start_wild(encounter, {})
